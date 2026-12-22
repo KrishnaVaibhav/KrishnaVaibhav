@@ -25,7 +25,7 @@
 <text x="38" y="36" font-size="14" font-weight="700" fill="#e6edf3">git streak --days</text>
 
 <g class="rise" style="animation-delay:0.10s">
-  <text x="85" y="110" font-size="30" font-weight="800" fill="#e6edf3" text-anchor="middle">1,013</text>
+  <text x="85" y="110" font-size="30" font-weight="800" fill="#e6edf3" text-anchor="middle">1,020</text>
   <text x="85" y="134" font-size="12" fill="#8fa3c7" text-anchor="middle">Total contributions</text>
   <text x="85" y="154" font-size="10.5" fill="#5b6a8c" text-anchor="middle">since Jan 2020</text>
 </g>
@@ -39,7 +39,7 @@
   <style>@keyframes ring { from { stroke-dashoffset: 263.9; } }</style>
   <text x="247.5" y="115" font-size="28" font-weight="800" fill="#e6edf3" text-anchor="middle">1</text>
   <text x="247.5" y="168" font-size="12" font-weight="700" fill="#5eead4" text-anchor="middle">Current streak</text>
-  <text x="247.5" y="186" font-size="10.5" fill="#5b6a8c" text-anchor="middle">Dec 20 – Dec 20, 2026</text>
+  <text x="247.5" y="186" font-size="10.5" fill="#5b6a8c" text-anchor="middle">Dec 22 – Dec 22, 2026</text>
 </g>
 <g class="rise" style="animation-delay:0.26s">
   <text x="410" y="110" font-size="30" font-weight="800" fill="#e6edf3" text-anchor="middle">6</text>
